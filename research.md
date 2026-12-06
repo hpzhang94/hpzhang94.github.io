@@ -26,6 +26,19 @@ title: Publications
 ## Preprints
 <ol>
 
+<li>
+  <span class="paper-title">Strike a POSE: Auditing and Undoing Gender Depiction Bias in Text-to-Image Generation</span>
+  <br>Rajatsubhra Chakraborty, Ritabrata Chakraborty, Xujun Che, Cori Faklaris, Sijia Qian, <b>Haopeng Zhang</b>, Xi Niu, Depeng Xu
+  <br>arXiv preprint
+  <br><a href="https://arxiv.org/abs/2611.35210" target="_blank">[pdf]</a>
+</li>
+
+<li>
+  <span class="paper-title">Where Have I Been? Benchmarking Trajectory-Level Spatial Reasoning in Egocentric Walkthroughs</span>
+  <br>Zizhong Li, <b>Haopeng Zhang</b>, Jiawei Zhang
+  <br>arXiv preprint
+  <br><a href="https://arxiv.org/abs/2611.40471" target="_blank">[pdf]</a>
+</li>
 
 <li>
   <span class="paper-title">Who Gets Unmasked? Sampler-Induced Bias in Diffusion Language Models</span>

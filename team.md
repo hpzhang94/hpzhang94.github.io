@@ -110,16 +110,6 @@ hide_title: true
   </div>
 
   <div class="team-member">
-    <img src="{{ site.github.url }}/images/teampic/mengqi.jpeg" alt="Mengqi Shi">
-    <h4><a href="https://www.linkedin.com/in/mengqi-shi-60a6a937b/" target="_blank">Mengqi Shi</a></h4>
-    <span class="team-role">Ph.D. student (Fall 2025 - )</span>
-    <ul>
-      <li>M.S. Nanyang Technological University</li>
-      <li>B.S. Southeast University</li>
-    </ul>
-  </div>
-
-  <div class="team-member">
     <img src="{{ site.github.url }}/images/teampic/shouju.jpeg" alt="Shouju Wang">
     <h4><a href="https://www.linkedin.com/in/shouju-wang-4b030a385/" target="_blank">Shouju Wang</a></h4>
     <span class="team-role">Ph.D. student (Fall 2025 - )</span>

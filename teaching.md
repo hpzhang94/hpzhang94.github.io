@@ -2,7 +2,12 @@
 title: Teaching
 layout: page
 ---
+## Spring 2027
 
+### DSBA 6010 Applications of Large Language Models 
+
+- **Time**: Tue 5:30 - 8:15 
+- **Location**: Dubois Center 805
 
 ## Courses Taught
 
